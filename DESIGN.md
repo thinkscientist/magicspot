@@ -1,6 +1,6 @@
 # Magic Spot design system
 
-All tokens live at the top of `app.css`. Components use only the semantic tokens, never the raw palette, so dark mode (which redefines the semantic tokens) just works. The structure matches Pour Decisions; the identity is Miami's.
+All tokens live at the top of `app.css`. Components use only the semantic tokens, never the raw palette, so dark mode (which redefines the semantic tokens) just works. The structure matches Stroll; the identity is Miami's.
 
 ## Palette: Miami Art Deco
 
@@ -43,7 +43,7 @@ The map fills the screen and runs under the status bar. The list is a drawer lai
 
 ## Motion
 
-Same tokens and moments as Pour Decisions: rows rise in after a filter or destination change, pins ripple in from the middle of the map, the drawer and sheet slide, the destination pin drops in. All of it is off under reduced motion.
+Same tokens and moments as Stroll: rows rise in after a filter or destination change, pins ripple in from the middle of the map, the drawer and sheet slide, the destination pin drops in. All of it is off under reduced motion.
 
 ## Drive mode
 

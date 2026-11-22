@@ -23,7 +23,7 @@ The look follows a small Miami Art Deco design system; see [DESIGN.md](DESIGN.md
 
 ## Running it
 
-It's a static site with no build step: `index.html`, `app.css`, `app.js` and `data.js`, plus MapLibre GL in `vendor/`, which draws the map. It has the same architecture as [Pour Decisions](https://github.com/thinkscientist/pourdecisions).
+It's a static site with no build step: `index.html`, `app.css`, `app.js` and `data.js`, plus MapLibre GL in `vendor/`, which draws the map. It has the same architecture as [Stroll](https://github.com/thinkscientist/stroll).
 
 - Locally: `python3 -m http.server`, then open http://localhost:8000.
 - On your phone: it needs HTTPS for location. Any static host works, such as GitHub Pages.

@@ -1,4 +1,4 @@
-/* Magic Spot — app logic. Plain JS, no build step. Same architecture as Pour Decisions. */
+/* Magic Spot — app logic. Plain JS, no build step. Same architecture as Stroll. */
 (() => {
   "use strict";
 
